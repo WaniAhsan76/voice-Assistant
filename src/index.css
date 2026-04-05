@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 25% 97%;
+    --foreground: 220 20% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 260 70% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 20% 90%;
+    --muted-foreground: 220 15% 40%;
+
+    --accent: 340 75% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 88%;
+    --input: 220 20% 88%;
+    --ring: 217 91% 60%;
+
+    --radius: 1.5rem;
+
+    /* Futuristic Voice Assistant Tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(260 70% 65%));
+    --gradient-secondary: linear-gradient(135deg, hsl(260 70% 65%), hsl(340 75% 60%));
+    --gradient-background: linear-gradient(180deg, hsl(220 25% 97%), hsl(217 91% 98%));
+    --gradient-card: linear-gradient(135deg, hsla(0 0% 100% / 0.9), hsla(0 0% 100% / 0.6));
+    --gradient-glow: radial-gradient(circle at center, hsla(217 91% 60% / 0.4), transparent 70%);
+    --gradient-radial: radial-gradient(circle at center, hsla(217 91% 60% / 0.15), transparent 70%);
+    --gradient-shimmer: linear-gradient(90deg, transparent, hsla(217 91% 60% / 0.1), transparent);
+    
+    --shadow-soft: 0 4px 20px -2px hsla(217 91% 60% / 0.15);
+    --shadow-strong: 0 8px 30px -4px hsla(217 91% 60% / 0.25);
+    --shadow-glow: 0 0 30px hsla(217 91% 60% / 0.5), 0 0 60px hsla(260 70% 65% / 0.3);
+    --shadow-glow-accent: 0 0 30px hsla(340 75% 60% / 0.5), 0 0 60px hsla(340 75% 60% / 0.3);
+    --shadow-glow-strong: 0 0 40px hsla(217 91% 60% / 0.6), 0 0 80px hsla(260 70% 65% / 0.4);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-glow: all 0.6s ease-in-out;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 220 25% 10%;
+    --foreground: 220 20% 95%;
+
+    --card: 220 25% 14%;
+    --card-foreground: 220 20% 95%;
+
+    --popover: 220 25% 14%;
+    --popover-foreground: 220 20% 95%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 260 70% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 20% 20%;
+    --muted-foreground: 220 15% 60%;
+
+    --accent: 340 75% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 217 91% 60%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(260 70% 65%));
+    --gradient-secondary: linear-gradient(135deg, hsl(260 70% 65%), hsl(340 75% 60%));
+    --gradient-background: linear-gradient(180deg, hsl(220 25% 10%), hsl(217 91% 8%));
+    --gradient-card: linear-gradient(135deg, hsla(220 25% 16% / 0.95), hsla(220 25% 14% / 0.6));
+    --gradient-glow: radial-gradient(circle at center, hsla(217 91% 60% / 0.6), transparent 70%);
+    --gradient-radial: radial-gradient(circle at center, hsla(217 91% 60% / 0.25), transparent 70%);
+    --gradient-shimmer: linear-gradient(90deg, transparent, hsla(217 91% 60% / 0.2), transparent);
+    
+    --shadow-soft: 0 4px 20px -2px hsla(217 91% 60% / 0.25);
+    --shadow-strong: 0 8px 30px -4px hsla(217 91% 60% / 0.35);
+    --shadow-glow: 0 0 40px hsla(217 91% 60% / 0.7), 0 0 80px hsla(260 70% 65% / 0.5);
+    --shadow-glow-accent: 0 0 40px hsla(340 75% 60% / 0.7), 0 0 80px hsla(340 75% 60% / 0.5);
+    --shadow-glow-strong: 0 0 50px hsla(217 91% 60% / 0.8), 0 0 100px hsla(260 70% 65% / 0.6);
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
+  }
+
+  /* Futuristic Glow Animations */
+  @keyframes pulse-glow {
+    0%, 100% {
+      box-shadow: var(--shadow-glow);
+      opacity: 1;
+    }
+    50% {
+      box-shadow: 0 0 50px hsla(217 91% 60% / 0.8), 0 0 100px hsla(260 70% 65% / 0.6);
+      opacity: 0.9;
+    }
+  }
+
+  @keyframes listening-wave {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 0.6;
+    }
+    50% {
+      transform: scale(1.15);
+      opacity: 0.3;
+    }
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -1000px 0;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+  }
+
+  @keyframes spin-slow {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  .animate-listening-wave {
+    animation: listening-wave 1.5s ease-in-out infinite;
+  }
+
+  .animate-spin-slow {
+    animation: spin-slow 3s linear infinite;
+  }
+
+  .glass-effect {
+    background: var(--gradient-card);
+    backdrop-filter: blur(16px) saturate(180%);
+    border: 1px solid hsla(var(--border) / 0.2);
+  }
+}

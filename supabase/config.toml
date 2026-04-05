@@ -1,0 +1,7 @@
+project_id = "vqgjwyczoopemsgrbrte"
+
+[functions.voice-ai]
+verify_jwt = false
+
+[functions.generate-presentation]
+verify_jwt = false
